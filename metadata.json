@@ -1,0 +1,6 @@
+{
+  "name": "Qynvora Solutions",
+  "description": "Software development and AI automation agency website with role-based owner and employee operations dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

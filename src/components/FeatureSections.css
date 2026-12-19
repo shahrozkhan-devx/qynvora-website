@@ -1,0 +1,797 @@
+.technology-showcase {
+  padding: clamp(42px, 6vw, 72px) 24px;
+  background: #f4f6f6;
+}
+
+.technology-showcase-shell,
+.salesforce-feature-shell {
+  width: min(100%, 1240px);
+  margin: 0 auto;
+}
+
+.technology-showcase-shell {
+  text-align: center;
+}
+
+.technology-showcase-eyebrow,
+.salesforce-tool-heading > p,
+.salesforce-feature-heading > p {
+  margin: 0 0 12px;
+  color: #0c8280;
+  font: 600 10px/1.5 var(--font-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.technology-showcase h2,
+.salesforce-feature-heading h2,
+.salesforce-tool-heading h2 {
+  margin: 0;
+  color: #102a36;
+  font: 650 clamp(25px, 3.4vw, 38px)/1.14 var(--font-display);
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+
+.technology-showcase-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 27px auto 0;
+}
+
+.technology-showcase-chip {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 15px;
+  border: 1px solid #e0e7e8;
+  border-radius: 999px;
+  background: #fff;
+  color: #243d49;
+  font: 600 10px/1 var(--font-mono);
+  white-space: nowrap;
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.technology-showcase-chip:hover {
+  transform: translateY(-2px);
+  border-color: #9acbc7;
+  box-shadow: 0 8px 20px rgba(17, 74, 80, .07);
+}
+
+.technology-showcase-logo {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  object-fit: contain;
+}
+
+.technology-showcase-logo.brand-icon-monochrome {
+  filter: none;
+}
+
+.service-detail-tech-concept-mark {
+  color: #087f79;
+  font: 700 7px/1 var(--font-mono);
+  letter-spacing: -.04em;
+  text-align: center;
+}
+
+.app-shell[data-theme="dark"] .service-detail-tech-concept-mark {
+  color: #70ddd3;
+}
+
+.salesforce-product-logo img {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+}
+
+.app-shell[data-theme="dark"] .technology-showcase {
+  background: #0d1722;
+}
+
+.app-shell[data-theme="dark"] .technology-showcase h2 {
+  color: #e7eff2;
+}
+
+.app-shell[data-theme="dark"] .technology-showcase-chip {
+  border-color: #293b4a;
+  background: #111f2d;
+  color: #dce7eb;
+}
+
+.salesforce-proof-strip {
+  padding: 22px 24px;
+  background: #061a26;
+  color: #f4fbff;
+}
+
+.salesforce-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid rgba(187, 217, 227, .13);
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse at 65% 0%, rgba(22, 185, 171, .1), transparent 50%),
+    #061a26;
+}
+
+.salesforce-proof-point {
+  display: flex;
+  min-height: 116px;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px clamp(18px, 3vw, 34px);
+  border-right: 1px solid rgba(187, 217, 227, .2);
+}
+
+.salesforce-proof-point:last-child {
+  border-right: 0;
+}
+
+.salesforce-proof-point strong {
+  color: #fff;
+  font: 700 clamp(27px, 3.5vw, 40px)/1 var(--font-display);
+  letter-spacing: -.045em;
+}
+
+.salesforce-proof-point span {
+  max-width: 230px;
+  margin-top: 9px;
+  color: #a9c1cd;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.salesforce-challenges {
+  padding: clamp(54px, 7vw, 86px) 24px;
+  border-radius: 20px;
+  background: #f3f5f5;
+}
+
+.salesforce-feature-heading {
+  max-width: 820px;
+}
+
+.salesforce-challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.salesforce-challenge-card {
+  min-height: 220px;
+  padding: 20px 19px;
+  border: 1px solid #e0e7e9;
+  border-radius: 15px;
+  background: #fff;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.salesforce-challenge-card:hover {
+  transform: translateY(-3px);
+  border-color: #c4d9dc;
+  box-shadow: 0 16px 35px rgba(11, 42, 51, .07);
+}
+
+.salesforce-challenge-tag {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: #fff;
+  font: 650 8px/1 var(--font-mono);
+  letter-spacing: .05em;
+}
+
+.salesforce-tone-blue.salesforce-challenge-tag,
+.salesforce-challenge-tag.salesforce-tone-blue {
+  background: #4a70aa;
+}
+
+.salesforce-challenge-tag.salesforce-tone-violet {
+  background: #725e9b;
+}
+
+.salesforce-challenge-tag.salesforce-tone-green {
+  background: #4c8069;
+}
+
+.salesforce-challenge-tag.salesforce-tone-amber {
+  background: #a36b34;
+}
+
+.salesforce-challenge-card h3 {
+  margin: 13px 0 7px;
+  color: #162f3a;
+  font: 650 15px/1.35 var(--font-display);
+  letter-spacing: -.02em;
+}
+
+.salesforce-challenge-card p {
+  margin: 0;
+  color: #526873;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.salesforce-capability-section {
+  padding: clamp(58px, 7vw, 88px) 24px;
+  background: #fff;
+}
+
+.salesforce-capability-heading > span {
+  display: block;
+  max-width: 700px;
+  margin-top: 12px;
+  color: #617680;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.salesforce-capability-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.salesforce-capability-tabs button {
+  display: inline-flex;
+  min-height: 39px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid #e0e7e9;
+  border-radius: 999px;
+  background: #fff;
+  color: #354e58;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.salesforce-capability-tabs button[aria-selected="true"] {
+  border-color: #097fd0;
+  background: #087fd2;
+  color: #fff;
+}
+
+.salesforce-capability-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.salesforce-capability-card {
+  display: flex;
+  min-height: 246px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid #dfe7e9;
+  border-top: 3px solid #18b9ad;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 9px 24px rgba(19, 53, 65, .025);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.salesforce-capability-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(19, 53, 65, .08);
+}
+
+.salesforce-capability-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 11px;
+}
+
+.salesforce-tone-aqua.salesforce-capability-mark {
+  background: #ddf7f5;
+  color: #0b9a91;
+}
+
+.salesforce-tone-coral.salesforce-capability-mark {
+  background: #ffe5e8;
+  color: #b94e70;
+}
+
+.salesforce-tone-orange.salesforce-capability-mark {
+  background: #fff0dd;
+  color: #c57927;
+}
+
+.salesforce-tone-blue.salesforce-capability-mark {
+  background: #e2f2fc;
+  color: #177db1;
+}
+
+.salesforce-tone-violet.salesforce-capability-mark {
+  background: #efe7fc;
+  color: #7658aa;
+}
+
+.salesforce-tone-green.salesforce-capability-mark {
+  background: #e2f3e8;
+  color: #46845e;
+}
+
+.salesforce-capability-card h3 {
+  margin: 15px 0 6px;
+  color: #19333e;
+  font: 650 14px/1.35 var(--font-display);
+}
+
+.salesforce-capability-card p {
+  margin: 0;
+  color: #617680;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.salesforce-capability-link {
+  margin-top: auto;
+  padding-top: 16px;
+  color: #0b8582;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.salesforce-tool-section {
+  padding: clamp(46px, 6vw, 66px) 24px;
+  background: #f4f6f6;
+}
+
+.salesforce-tool-heading {
+  max-width: 650px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+.salesforce-tool-heading h2 {
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.salesforce-tool-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+
+.salesforce-tool-chip {
+  display: inline-flex;
+  min-height: 39px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid #e0e7e8;
+  border-radius: 999px;
+  background: #fff;
+  color: #233d49;
+  font: 550 9px/1.2 var(--font-mono);
+}
+
+.salesforce-tool-chip > svg,
+.salesforce-tool-brand {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  color: #168cad;
+  object-fit: contain;
+}
+
+.salesforce-lead-section {
+  padding: clamp(54px, 7vw, 85px) 24px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(30, 173, 194, .19), transparent 43%),
+    linear-gradient(125deg, #041521, #062738 65%, #06212c);
+}
+
+.salesforce-lead-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(35px, 7vw, 92px);
+  align-items: start;
+}
+
+.salesforce-lead-copy {
+  padding-top: 8px;
+}
+
+.salesforce-lead-copy > p:first-child {
+  margin: 0 0 14px;
+  color: #63d8cd;
+  font: 650 9px/1.5 var(--font-mono);
+  letter-spacing: .13em;
+}
+
+.salesforce-lead-copy h2 {
+  max-width: 520px;
+  margin: 0;
+  color: #f4fbff;
+  font: 650 clamp(31px, 4vw, 46px)/1.08 var(--font-display);
+  letter-spacing: -.045em;
+}
+
+.salesforce-lead-copy > p:not(:first-child) {
+  max-width: 510px;
+  margin: 14px 0 23px;
+  color: #b7c8d0;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.salesforce-lead-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.salesforce-lead-points li {
+  display: flex;
+  min-height: 47px;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid rgba(211, 231, 236, .17);
+  color: #d6e2e7;
+  font-size: 10px;
+}
+
+.salesforce-lead-points svg {
+  flex: 0 0 15px;
+  color: #39cfc1;
+}
+
+.salesforce-lead-form,
+.salesforce-lead-success {
+  position: relative;
+  padding: clamp(18px, 3vw, 30px);
+  border: 1px solid rgba(202, 229, 236, .22);
+  border-radius: 16px;
+  background: rgba(3, 22, 34, .58);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .18);
+}
+
+.salesforce-lead-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.salesforce-lead-fields label {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.salesforce-lead-fields label > span {
+  color: #a9c3cf;
+  font: 550 9px/1.4 var(--font-mono);
+}
+
+.salesforce-lead-fields label b {
+  color: #46d3c7;
+  font-weight: 700;
+}
+
+.salesforce-lead-fields label small {
+  color: #718b98;
+}
+
+.salesforce-lead-fields input,
+.salesforce-lead-fields select,
+.salesforce-lead-fields textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid rgba(188, 218, 228, .24);
+  border-radius: 8px;
+  outline: 0;
+  background: rgba(2, 20, 31, .75);
+  color: #eff8fa;
+  font: 450 11px/1.5 var(--font-sans);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.salesforce-lead-fields select {
+  color-scheme: dark;
+}
+
+.salesforce-lead-fields input::placeholder,
+.salesforce-lead-fields textarea::placeholder {
+  color: #6f8995;
+}
+
+.salesforce-lead-fields input:focus,
+.salesforce-lead-fields select:focus,
+.salesforce-lead-fields textarea:focus {
+  border-color: #26c4b8;
+  box-shadow: 0 0 0 3px rgba(38, 196, 184, .12);
+}
+
+.salesforce-lead-fields textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.salesforce-lead-message {
+  grid-column: 1 / -1;
+}
+
+.salesforce-lead-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 17px;
+  color: #afc1c9;
+  font-size: 9px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.salesforce-lead-consent input {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  margin: 1px 0 0;
+  accent-color: #16b8ac;
+}
+
+.salesforce-lead-error {
+  margin: 13px 0 0;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 142, 142, .35);
+  border-radius: 7px;
+  background: rgba(128, 28, 38, .2);
+  color: #ffc0c5;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.salesforce-lead-submit-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(188, 218, 228, .2);
+}
+
+.salesforce-lead-submit-row > p {
+  max-width: 250px;
+  margin: 0;
+  color: #91aab5;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.salesforce-lead-submit-row > button {
+  display: inline-flex;
+  min-height: 42px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #19b9ac;
+  color: #06242a;
+  font-size: 10px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.salesforce-lead-submit-row > button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #57d8ca;
+}
+
+.salesforce-lead-submit-row > button:disabled {
+  cursor: progress;
+  opacity: .7;
+}
+
+.salesforce-lead-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.salesforce-lead-success {
+  display: flex;
+  min-height: 280px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.salesforce-lead-success > svg {
+  color: #44d1c5;
+}
+
+.salesforce-lead-success h3 {
+  margin: 14px 0 0;
+  color: #f2fbfd;
+  font: 650 23px/1.2 var(--font-display);
+}
+
+.salesforce-lead-success p {
+  max-width: 430px;
+  margin: 10px 0 0;
+  color: #b5c8d0;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.salesforce-lead-success button {
+  margin-top: 20px;
+  padding: 10px 14px;
+  border: 1px solid rgba(198, 227, 234, .3);
+  border-radius: 7px;
+  background: transparent;
+  color: #e4f2f5;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.app-shell[data-theme="dark"] .salesforce-challenges,
+.app-shell[data-theme="dark"] .salesforce-tool-section {
+  background: #0d1722;
+}
+
+.app-shell[data-theme="dark"] .salesforce-capability-section {
+  background: #0a111d;
+}
+
+.app-shell[data-theme="dark"] .salesforce-feature-heading h2,
+.app-shell[data-theme="dark"] .salesforce-tool-heading h2 {
+  color: #e7eff2;
+}
+
+.app-shell[data-theme="dark"] .salesforce-challenge-card,
+.app-shell[data-theme="dark"] .salesforce-capability-card {
+  border-color: #293b4a;
+  background: #111f2d;
+}
+
+.app-shell[data-theme="dark"] .salesforce-challenge-card h3,
+.app-shell[data-theme="dark"] .salesforce-capability-card h3 {
+  color: #e7eff2;
+}
+
+.app-shell[data-theme="dark"] .salesforce-challenge-card p,
+.app-shell[data-theme="dark"] .salesforce-capability-card p,
+.app-shell[data-theme="dark"] .salesforce-capability-heading > span {
+  color: #a9bbc4;
+}
+
+.app-shell[data-theme="dark"] .salesforce-capability-tabs button,
+.app-shell[data-theme="dark"] .salesforce-tool-chip {
+  border-color: #293b4a;
+  background: #111f2d;
+  color: #dce7eb;
+}
+
+.app-shell[data-theme="dark"] .salesforce-capability-tabs button[aria-selected="true"] {
+  border-color: #087fd2;
+  background: #087fd2;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .salesforce-proof-point {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .salesforce-challenge-grid,
+  .salesforce-capability-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .salesforce-lead-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .salesforce-proof-strip {
+    padding: 14px;
+  }
+
+  .salesforce-proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-radius: 12px;
+  }
+
+  .salesforce-proof-point {
+    min-height: 96px;
+    padding: 15px;
+  }
+
+  .salesforce-proof-point:nth-child(2) {
+    border-right: 0;
+  }
+
+  .salesforce-proof-point:nth-child(n + 3) {
+    border-top: 1px solid rgba(187, 217, 227, .2);
+  }
+
+  .salesforce-challenges,
+  .salesforce-capability-section,
+  .salesforce-tool-section,
+  .salesforce-lead-section {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .salesforce-challenge-grid,
+  .salesforce-capability-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .salesforce-challenge-card {
+    min-height: 0;
+    padding: 17px;
+  }
+
+  .salesforce-capability-card {
+    min-height: 205px;
+  }
+
+  .salesforce-lead-fields {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .salesforce-lead-message {
+    grid-column: auto;
+  }
+
+  .salesforce-lead-submit-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .salesforce-lead-submit-row > p {
+    max-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .technology-showcase-chip,
+  .salesforce-challenge-card,
+  .salesforce-capability-tabs button,
+  .salesforce-capability-card,
+  .salesforce-lead-fields input,
+  .salesforce-lead-fields select,
+  .salesforce-lead-fields textarea,
+  .salesforce-lead-submit-row > button {
+    transition: none;
+  }
+}
