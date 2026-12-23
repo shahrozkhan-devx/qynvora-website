@@ -375,18 +375,17 @@ const ServicesPage = ({
             /* @__PURE__ */ jsx("p", { className: "services-section-kicker", children: "Selected client projects" }),
             /* @__PURE__ */ jsx("h2", { id: "services-projects-title", className: "font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#051336]", children: "Software in practice." })
           ] }),
-          /* @__PURE__ */ jsx("span", { className: "text-xs text-slate-500", children: "Explore public project repositories" })
+          /* @__PURE__ */ jsx("span", { className: "text-xs text-slate-500", children: "Selected client work" })
         ] }),
-        /* @__PURE__ */ jsx("div", { className: "grid grid-cols-1 md:grid-cols-3 gap-4", children: CLIENT_PROJECTS.map((project, index) => /* @__PURE__ */ jsxs("article", { className: "services-project-card", children: [
-          /* @__PURE__ */ jsx("div", { className: `services-project-logo client-project-art-${index + 1}`, children: /* @__PURE__ */ jsx("img", { src: project.logoUrl, alt: `${project.title} logo`, loading: "lazy" }) }),
+        /* @__PURE__ */ jsx("div", { className: "services-project-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4", children: CLIENT_PROJECTS.map((project, index) => /* @__PURE__ */ jsxs("article", { className: "services-project-card", children: [
+          /* @__PURE__ */ jsxs("div", { className: `services-project-logo client-project-art-${index + 1}`, children: [
+            project.imageUrl && /* @__PURE__ */ jsx("img", { src: project.imageUrl, alt: "", "aria-hidden": "true", loading: "lazy", className: "services-project-preview" }),
+            /* @__PURE__ */ jsx("img", { src: project.logoUrl, alt: `${project.title} logo`, loading: "lazy", className: "services-project-logo-mark" })
+          ] }),
           /* @__PURE__ */ jsxs("div", { className: "p-5", children: [
             /* @__PURE__ */ jsx("span", { children: project.industry }),
             /* @__PURE__ */ jsx("h3", { children: project.title }),
-            /* @__PURE__ */ jsx("p", { children: project.deliverable }),
-            /* @__PURE__ */ jsxs("a", { href: project.repoUrl, target: "_blank", rel: "noopener noreferrer", children: [
-              "View repository ",
-              /* @__PURE__ */ jsx(ArrowUpRight, { className: "w-3.5 h-3.5" })
-            ] })
+            /* @__PURE__ */ jsx("p", { children: project.deliverable })
           ] })
         ] }, project.id)) })
       ] }),

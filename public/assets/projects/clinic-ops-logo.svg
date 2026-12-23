@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <rect x="34" y="26" width="70" height="70" rx="20" fill="#EAF2FF"/>
+  <path d="M65 41h9v16h16v9H74v16h-9V66H49v-9h16V41Z" fill="#1769E0"/>
+  <circle cx="89" cy="40" r="5" fill="#38BDF8"/>
+  <text x="121" y="61" fill="#0B1C3A" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-1">CLINIC OPS</text>
+  <text x="123" y="84" fill="#62748B" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.5">CARE IN SYNC</text>
+</svg>

@@ -20,7 +20,7 @@ const PerspectiveCarousel = ({
     /* @__PURE__ */ jsx(
       "div",
       {
-        className: "relative h-[440px] sm:h-[470px] flex items-center justify-center overflow-visible",
+        className: "perspective-carousel-stage relative h-[440px] sm:h-[470px] flex items-center justify-center overflow-visible",
         style: { perspective: "1300px" },
         children: items.map((project, idx) => {
           const offset = getRelativeOffset(idx);
@@ -48,12 +48,15 @@ const PerspectiveCarousel = ({
                 }
               },
               style: {
-                transform: `translateX(${translateX}%) scale(${scale}) rotateY(${rotateY}deg)`,
+                "--carousel-offset": `${translateX}%`,
+                "--carousel-scale": scale,
+                "--carousel-rotation": `${rotateY}deg`,
                 opacity,
                 zIndex,
                 transition: "transform 520ms cubic-bezier(0.16, 1, 0.3, 1), opacity 400ms ease"
               },
-              className: "absolute w-full max-w-[440px] h-[410px] sm:h-[430px] sm-media-card group cursor-pointer bg-[#051336] shadow-2xl",
+              "data-active": isCenter,
+              className: "perspective-carousel-card absolute w-full max-w-[440px] h-[410px] sm:h-[430px] sm-media-card group cursor-pointer bg-[#051336] shadow-2xl",
               children: [
                 !imgErrors[project.id] && /* @__PURE__ */ jsx(
                   "img",
@@ -66,6 +69,7 @@ const PerspectiveCarousel = ({
                     className: "absolute inset-0 w-full h-full object-cover sm-media-card-img"
                   }
                 ),
+                project.logoUrl && /* @__PURE__ */ jsx("span", { className: "portfolio-project-logo portfolio-project-logo-carousel", children: /* @__PURE__ */ jsx("img", { src: project.logoUrl, alt: `${project.title} logo`, loading: "lazy" }) }),
                 /* @__PURE__ */ jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#03091E] via-[#03091E]/60 to-[#03091E]/25" }),
                 /* @__PURE__ */ jsxs("div", { className: "relative h-full p-6 sm:p-7 flex flex-col justify-between text-white", children: [
                   /* @__PURE__ */ jsxs("div", { className: "flex items-center justify-between gap-2", children: [
@@ -84,8 +88,7 @@ const PerspectiveCarousel = ({
                   ] }),
                   /* @__PURE__ */ jsxs("div", { children: [
                     /* @__PURE__ */ jsx("h3", { className: "font-display text-xl sm:text-2xl font-bold leading-snug mb-2", children: project.title }),
-                    /* @__PURE__ */ jsx("p", { className: "text-xs text-slate-200 leading-relaxed line-clamp-2 mb-4", children: project.deliverable }),
-                    /* @__PURE__ */ jsx("div", { className: "font-mono-num text-xs text-slate-300", children: project.stack.slice(0, 3).join(" \xB7 ") })
+                    /* @__PURE__ */ jsx("p", { className: "text-xs text-slate-200 leading-relaxed line-clamp-2 mb-4", children: project.deliverable })
                   ] })
                 ] })
               ]

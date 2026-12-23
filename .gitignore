@@ -6,4 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+.vercel/
 .aistudio/
+
+.vercel
+.env*

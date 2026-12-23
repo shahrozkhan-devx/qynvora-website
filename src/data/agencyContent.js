@@ -1,3 +1,7 @@
+import demoCommerceImage from "../assets/images/demo_web_commerce_1797499197540.jpg";
+import demoSoftwareImage from "../assets/images/demo_custom_software_1797499194940.jpg";
+import demoAiImage from "../assets/images/demo_ai_automation_1797499196480.jpg";
+
 const HERO_IMAGE_URL = "/src/assets/images/hero_qynvora_architecture_1797499195925.jpg";
 const QYNVORA_LOGO_URL = "/assets/aistudio/qynvora-logo_81e7cf17.jpeg";
 const CLIENT_PROJECTS = [
@@ -7,7 +11,7 @@ const CLIENT_PROJECTS = [
     category: "Web Development",
     industry: "Marine & Industrial Engineering",
     proofLabel: "Client project",
-    imageUrl: "",
+    imageUrl: "/assets/projects/seastride-preview.webp",
     logoUrl: "/assets/clients/seastride-logo.png",
     problem: "A corporate website for a marine and industrial engineering services company.",
     approach: "A service-led presentation of inspection, testing, calibration, and maintenance.",
@@ -18,8 +22,7 @@ const CLIENT_PROJECTS = [
       "Testing and calibration capabilities",
       "Maintenance service information"
     ],
-    isClient: true,
-    repoUrl: "https://github.com/shahrozkhan-devx/seastride"
+    isClient: true
   },
   {
     id: "client-delta-computers",
@@ -27,18 +30,17 @@ const CLIENT_PROJECTS = [
     category: "Web Development",
     industry: "Computer Retail",
     proofLabel: "Client project",
-    imageUrl: "",
+    imageUrl: "/assets/projects/delta-computers-preview.jpg",
     logoUrl: "/assets/clients/delta-computers-logo.png",
     problem: "A digital presence for a computer retail business.",
-    approach: "A dedicated website project presented in the public GitHub repository.",
+    approach: "A focused online presence for a computer retail business.",
     deliverable: "Computer retail website project.",
     stack: [],
     architectureHighlights: [
-      "Dedicated public project repository",
-      "Computer retail business presence"
+      "Computer retail business presence",
+      "Clear product and service information"
     ],
-    isClient: true,
-    repoUrl: "https://github.com/shahrozkhan-devx/delta-computers"
+    isClient: true
   },
   {
     id: "client-al-mubasher",
@@ -46,7 +48,7 @@ const CLIENT_PROJECTS = [
     category: "Web Development",
     industry: "Home Services \xB7 Karachi",
     proofLabel: "Client project",
-    imageUrl: "",
+    imageUrl: "/assets/projects/al-mubashir-preview.jpg",
     logoUrl: "/assets/clients/al-mubashir-logo.png",
     problem: "A multilingual home-services website for appliance repair services in Karachi.",
     approach: "Service listings and contact booking for AC, refrigerator, and appliance repairs.",
@@ -57,9 +59,7 @@ const CLIENT_PROJECTS = [
       "Service listings and contact booking",
       "Karachi service area"
     ],
-    isClient: true,
-    repoUrl: "https://github.com/shahrozkhan-devx/al-mubashir-",
-    websiteUrl: "https://al-mubashir.netlify.app/"
+    isClient: true
   }
 ];
 const FACTUAL_PROOF_METRICS = [
@@ -198,11 +198,11 @@ const DEMO_PROJECTS = [
     category: "Web Development",
     industry: "Retail & E-Commerce",
     proofLabel: "Concept Demo",
-    imageUrl: "/src/assets/images/demo_web_commerce_1797499197540.jpg",
+    imageUrl: demoCommerceImage,
+    logoUrl: "/assets/projects/retail-storefront-logo.svg",
     problem: "Local and international retail brands need fast mobile browsing without bloated page builders slowing checkout.",
     approach: "Built a lightweight React catalog with keyboard-accessible filtering, structured product variants, and instant WhatsApp/email order routing.",
     deliverable: "Sub-second static asset delivery, responsive product drawer, and validated order inquiry capture.",
-    stack: ["React", "JavaScript", "Tailwind CSS", "Vercel"],
     architectureHighlights: [
       "Responsive grid verified across mobile (375px) and desktop (1440px)",
       "Zero-pill editorial product metadata and high-contrast checkout flow",
@@ -215,11 +215,11 @@ const DEMO_PROJECTS = [
     category: "Custom Software",
     industry: "Clinics & Operations",
     proofLabel: "Concept Demo",
-    imageUrl: "/src/assets/images/demo_custom_software_1797499194940.jpg",
+    imageUrl: demoSoftwareImage,
+    logoUrl: "/assets/projects/clinic-ops-logo.svg",
     problem: "Multi-staff clinics and SMEs rely on disconnected sheets for appointments, staff assignments, and milestone billing.",
     approach: "Designed a concept for a unified operations dashboard with role-based workflows, task tracking, and PKR/USD invoicing.",
     deliverable: "A concept interface for staff workflows, task visibility, and milestone billing.",
-    stack: ["React", "JavaScript", "Node.js", "Playwright"],
     architectureHighlights: [
       "Role-aware dashboard concept for staff workflows",
       "Owner overview paired with a focused task workspace",
@@ -232,15 +232,83 @@ const DEMO_PROJECTS = [
     category: "AI & Automation",
     industry: "B2B Services & SaaS",
     proofLabel: "Concept Demo",
-    imageUrl: "/src/assets/images/demo_ai_automation_1797499196480.jpg",
+    imageUrl: demoAiImage,
+    logoUrl: "/assets/projects/ai-triage-logo.svg",
     problem: "Sales and support teams waste hours summarizing inbound inquiries and drafting personalized follow-ups manually.",
     approach: "Designed a structured AI workflow queue that summarizes prospect context and drafts replies for mandatory partner sign-off.",
     deliverable: "Auditable AI workflow pipeline where zero external messages send without explicit human approval.",
-    stack: ["Gemini API", "JavaScript", "Express", "Human approval"],
     architectureHighlights: [
       "Human-in-the-loop approval gate before any client-facing action",
       "Least-privilege API integration with full prompt and cost boundaries",
       "Structured audit trail recording requester, summary, and partner approver"
+    ]
+  },
+  {
+    id: "project-hcm-lite",
+    title: "HCM Lite — Human Capital Management",
+    category: "Custom Software",
+    industry: "Human Resources & Workforce",
+    proofLabel: "Product project",
+    imageUrl: "/assets/projects/hcm-lite-preview.svg",
+    logoUrl: "/assets/projects/hcm-lite-logo.svg",
+    problem: "HR teams need one place to manage employee records, attendance, leave, payroll, and internal communication.",
+    approach: "Built a role-based HCM platform for administrators, HR teams, and employees, with AI-assisted workflows and auditable actions.",
+    deliverable: "A connected people-operations platform with nine modules and role-specific experiences.",
+    architectureHighlights: [
+      "Admin, HR, and employee role-specific dashboards",
+      "Attendance, leave approvals, payroll, and payslips",
+      "Row-level security, audit history, and scoped AI assistance"
+    ]
+  },
+  {
+    id: "project-maintainiq",
+    title: "MaintainIQ — QR Maintenance System",
+    category: "Custom Software",
+    industry: "Asset & Facilities Operations",
+    proofLabel: "Product project",
+    imageUrl: "/assets/projects/maintainiq-preview.svg",
+    logoUrl: "/assets/projects/maintainiq-logo.svg",
+    problem: "Facilities teams need a reliable way to track equipment, capture maintenance issues, and follow each repair through to completion.",
+    approach: "Created an asset and ticket workflow with QR code access, status updates, technician assignment, and maintenance history.",
+    deliverable: "A responsive maintenance dashboard and QR-powered asset reporting flow.",
+    architectureHighlights: [
+      "Asset records, QR generation, and public issue reporting",
+      "Reported-to-resolved ticket tracking and technician assignment",
+      "Per-asset history timeline and Supabase-backed authentication"
+    ]
+  },
+  {
+    id: "project-morrow-commerce",
+    title: "Morrow — Fashion Commerce Platform",
+    category: "Web Development",
+    industry: "Fashion & E-Commerce",
+    proofLabel: "Product project",
+    imageUrl: "/assets/projects/morrow-preview.svg",
+    logoUrl: "/assets/projects/morrow-logo.svg",
+    problem: "Fashion stores need a polished storefront and dependable order handling without collecting payment-card data.",
+    approach: "Built an authenticated catalog and cart experience with product search, category filters, and server-validated order creation.",
+    deliverable: "A full-stack storefront with a separate API and Supabase-backed product and order data.",
+    architectureHighlights: [
+      "Product catalog with search and category filters",
+      "Persistent cart and authenticated order creation",
+      "Server-checked stock and pricing during order submission"
+    ]
+  },
+  {
+    id: "project-stock-ledger",
+    title: "Stock Ledger — Inventory Management",
+    category: "Custom Software",
+    industry: "Inventory & Retail Operations",
+    proofLabel: "Product project",
+    imageUrl: "/assets/projects/stock-ledger-preview.svg",
+    logoUrl: "/assets/projects/stock-ledger-logo.svg",
+    problem: "Small teams need accurate inventory visibility and a clear record of every stock movement.",
+    approach: "Built a lightweight inventory tool for product records, stock-in and stock-out transactions, and low-stock monitoring.",
+    deliverable: "An inventory dashboard with transaction history, CSV reports, and data backup and restore.",
+    architectureHighlights: [
+      "Inventory search and stock-in / stock-out tracking",
+      "Low-stock alerts, transaction history, and reports",
+      "CSV export and JSON backup and restore"
     ]
   }
 ];

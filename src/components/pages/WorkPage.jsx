@@ -1,6 +1,6 @@
 import { jsx, jsxs } from "react/jsx-runtime";
 import { useEffect, useState } from "react";
-import { ArrowUpRight, CheckCircle2, ExternalLink, X } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, X } from "lucide-react";
 import { CLIENT_PROJECTS, DEMO_PROJECTS } from "../../data/agencyContent";
 const WorkPage = ({
   initialDemoId,
@@ -32,23 +32,10 @@ const WorkPage = ({
         {
           className: "qyn-stagger-2 font-display text-3xl sm:text-5xl font-bold tracking-tight max-w-3xl mb-5 leading-[1.08]",
           style: { textWrap: "balance" },
-          children: "Client projects and carefully labelled concept work."
+          children: "Client partnerships and product builds."
         }
       ),
-      /* @__PURE__ */ jsx("p", { className: "qyn-stagger-3 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed", children: "Explore projects for Seastride Engineering, Delta Computers, and Al-Mubasher alongside concept demonstrations. Each project is clearly identified, with public repositories linked for verification." }),
-      /* @__PURE__ */ jsxs(
-        "a",
-        {
-          href: "https://github.com/shahrozkhan-devx",
-          target: "_blank",
-          rel: "noopener noreferrer",
-          className: "qyn-stagger-4 mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#7DD3FC] transition-colors",
-          children: [
-            "View all repositories",
-            /* @__PURE__ */ jsx(ExternalLink, { className: "w-4 h-4" })
-          ]
-        }
-      )
+      /* @__PURE__ */ jsx("p", { className: "qyn-stagger-3 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed", children: "A selection of client websites and independently built products across workforce management, maintenance operations, e-commerce, and inventory." })
     ] }) }),
     /* @__PURE__ */ jsxs("section", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20", children: [
       /* @__PURE__ */ jsxs("div", { className: "flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10", children: [
@@ -73,7 +60,7 @@ const WorkPage = ({
           " projects"
         ] })
       ] }),
-      /* @__PURE__ */ jsx("div", { className: "grid grid-cols-1 md:grid-cols-3 gap-7", children: filtered.map((project, idx) => /* @__PURE__ */ jsxs(
+      /* @__PURE__ */ jsx("div", { className: "portfolio-work-grid grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 lg:gap-7", children: filtered.map((project, idx) => /* @__PURE__ */ jsxs(
         "article",
         {
           style: { animationDelay: `${idx * 70}ms` },
@@ -88,6 +75,7 @@ const WorkPage = ({
                 "aria-label": `View details for ${project.title}`,
                 children: [
                   project.isClient ? /* @__PURE__ */ jsxs("div", { className: `client-project-art client-project-art-work client-project-art-${CLIENT_PROJECTS.findIndex((item) => item.id === project.id) + 1}`, children: [
+                    project.imageUrl && /* @__PURE__ */ jsx("img", { src: project.imageUrl, alt: "", "aria-hidden": "true", loading: "lazy", className: "client-project-photo" }),
                     /* @__PURE__ */ jsx("span", { className: "client-project-number", children: "Client project" }),
                     /* @__PURE__ */ jsx("span", { className: "client-project-art-label", children: project.industry }),
                     /* @__PURE__ */ jsx("span", { className: "client-logo-plaque", children: /* @__PURE__ */ jsx("img", { src: project.logoUrl, alt: `${project.title} logo`, loading: "lazy" }) }),
@@ -102,6 +90,7 @@ const WorkPage = ({
                       className: "absolute inset-0 w-full h-full object-cover sm-media-card-img"
                     }
                   ),
+                  !project.isClient && project.logoUrl && /* @__PURE__ */ jsx("span", { className: "portfolio-project-logo", children: /* @__PURE__ */ jsx("img", { src: project.logoUrl, alt: `${project.title} logo`, loading: "lazy" }) }),
                   /* @__PURE__ */ jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#03091E] via-[#03091E]/55 to-[#03091E]/20" }),
                   /* @__PURE__ */ jsx("div", { className: "relative p-6 flex justify-end", children: /* @__PURE__ */ jsx("span", { className: "w-10 h-10 rounded-full bg-white/15 backdrop-blur-sm group-hover:bg-[#0066FF] text-white inline-flex items-center justify-center transition-colors", children: /* @__PURE__ */ jsx(ArrowUpRight, { className: "w-4 h-4 qyn-arrow-diag" }) }) }),
                   /* @__PURE__ */ jsxs("div", { className: "relative p-7 text-white", children: [
@@ -112,41 +101,13 @@ const WorkPage = ({
                     ] }),
                     /* @__PURE__ */ jsx("h2", { className: "font-display text-xl font-bold leading-snug mb-2.5", children: project.title }),
                     /* @__PURE__ */ jsx("p", { className: "text-xs text-slate-300 leading-relaxed line-clamp-2 mb-4", children: project.deliverable }),
-                    /* @__PURE__ */ jsx("div", { className: "font-mono-num text-xs text-slate-300", children: project.isClient ? "Verified public project" : project.stack.slice(0, 3).join(" \xB7 ") })
                   ] })
                 ]
               }
             ),
             /* @__PURE__ */ jsxs("div", { className: "portfolio-card-actions", children: [
-              project.repoUrl ? /* @__PURE__ */ jsxs(
-                "a",
-                {
-                  href: project.repoUrl,
-                  target: "_blank",
-                  rel: "noopener noreferrer",
-                  onClick: (event) => event.stopPropagation(),
-                  className: "portfolio-repository-link",
-                  children: [
-                    /* @__PURE__ */ jsx("span", { children: "View repository" }),
-                    /* @__PURE__ */ jsx(ExternalLink, { className: "w-3.5 h-3.5" })
-                  ]
-                }
-              ) : /* @__PURE__ */ jsx("span", { className: "portfolio-demo-label", children: "Concept demo" }),
-              project.websiteUrl && /* @__PURE__ */ jsxs(
-                "a",
-                {
-                  href: project.websiteUrl,
-                  target: "_blank",
-                  rel: "noopener noreferrer",
-                  onClick: (event) => event.stopPropagation(),
-                  className: "portfolio-repository-link",
-                  children: [
-                    /* @__PURE__ */ jsx("span", { children: "Live website" }),
-                    /* @__PURE__ */ jsx(ExternalLink, { className: "w-3.5 h-3.5" })
-                  ]
-                }
-              ),
-              !project.isClient && /* @__PURE__ */ jsxs(
+              /* @__PURE__ */ jsx("span", { className: "portfolio-demo-label", children: project.isClient ? "Client project" : "Project overview" }),
+              /* @__PURE__ */ jsxs(
                 "button",
                 {
                   type: "button",
@@ -198,10 +159,12 @@ const WorkPage = ({
                 )
               ] }),
               selectedDemo.isClient ? /* @__PURE__ */ jsxs("div", { className: `client-project-art client-project-art-modal client-project-art-${CLIENT_PROJECTS.findIndex((item) => item.id === selectedDemo.id) + 1} rounded-2xl mb-6`, children: [
+                selectedDemo.imageUrl && /* @__PURE__ */ jsx("img", { src: selectedDemo.imageUrl, alt: "", "aria-hidden": "true", loading: "lazy", className: "client-project-photo" }),
                 /* @__PURE__ */ jsx("span", { className: "client-project-art-label", children: selectedDemo.industry }),
                 /* @__PURE__ */ jsx("span", { className: "client-project-art-name", children: selectedDemo.title }),
+                /* @__PURE__ */ jsx("span", { className: "client-logo-plaque", children: /* @__PURE__ */ jsx("img", { src: selectedDemo.logoUrl, alt: `${selectedDemo.title} logo`, loading: "lazy" }) }),
                 /* @__PURE__ */ jsx("span", { className: "client-project-orbit", "aria-hidden": "true" })
-              ] }) : /* @__PURE__ */ jsx("div", { className: "aspect-[16/9] rounded-2xl overflow-hidden bg-slate-100 mb-6", children: /* @__PURE__ */ jsx(
+              ] }) : /* @__PURE__ */ jsxs("div", { className: "portfolio-project-modal-preview aspect-[16/9] rounded-2xl overflow-hidden bg-slate-100 mb-6", children: [/* @__PURE__ */ jsx(
                 "img",
                 {
                   src: selectedDemo.imageUrl,
@@ -209,7 +172,7 @@ const WorkPage = ({
                   referrerPolicy: "no-referrer",
                   className: "w-full h-full object-cover"
                 }
-              ) }),
+              ), selectedDemo.logoUrl && /* @__PURE__ */ jsx("span", { className: "portfolio-project-logo", children: /* @__PURE__ */ jsx("img", { src: selectedDemo.logoUrl, alt: `${selectedDemo.title} logo`, loading: "lazy" }) })] }),
               /* @__PURE__ */ jsxs("div", { className: "space-y-4 text-sm text-slate-700", children: [
                 /* @__PURE__ */ jsxs("p", { children: [
                   /* @__PURE__ */ jsx("strong", { className: "text-[#051336]", children: selectedDemo.isClient ? "Overview:" : "Problem:" }),
@@ -234,29 +197,6 @@ const WorkPage = ({
                   ] }, hl)) })
                 ] }),
                 /* @__PURE__ */ jsxs("div", { className: "pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4", children: [
-                  /* @__PURE__ */ jsxs("div", { className: "flex flex-wrap items-center gap-3", children: [
-                    selectedDemo.repoUrl && /* @__PURE__ */ jsx(
-                      "a",
-                      {
-                        href: selectedDemo.repoUrl,
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        className: "text-xs font-semibold text-[#0066FF] hover:text-[#0052CC]",
-                        children: "GitHub repository"
-                      }
-                    ),
-                    selectedDemo.websiteUrl && /* @__PURE__ */ jsx(
-                      "a",
-                      {
-                        href: selectedDemo.websiteUrl,
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        className: "text-xs font-semibold text-[#0066FF] hover:text-[#0052CC]",
-                        children: "Live website"
-                      }
-                    ),
-                    selectedDemo.stack.length > 0 && /* @__PURE__ */ jsx("span", { className: "text-xs font-mono-num text-slate-500", children: selectedDemo.stack.join(" \xB7 ") })
-                  ] }),
                   !selectedDemo.isClient && /* @__PURE__ */ jsx(
                     "button",
                     {

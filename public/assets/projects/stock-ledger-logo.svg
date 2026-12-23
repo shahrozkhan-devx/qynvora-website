@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <rect x="32" y="25" width="70" height="70" rx="18" fill="#EAF2FF"/>
+  <path d="M48 44h38M48 57h24M48 70h38M48 83h24" stroke="#1769E0" stroke-width="5" stroke-linecap="round"/>
+  <path d="m73 65 9-9 8 7 11-14" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="119" y="59" fill="#0B1C3A" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-1">STOCK LEDGER</text>
+  <text x="121" y="82" fill="#62748B" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">EVERY MOVEMENT, CLEAR</text>
+</svg>

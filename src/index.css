@@ -15,6 +15,16 @@
     --qyn-border: #E2E8F0;
   }
 
+  .about-client-preview-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    filter: brightness(.68) saturate(.9);
+    object-fit: cover;
+  }
+
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
@@ -358,6 +368,289 @@
   .home-hero-controls button,
   .home-hero-client-logo {
     transition: none;
+  }
+}
+
+/* Keep every service detail page on Qynvora's shared navy and blue palette. */
+.service-detail-page {
+  --service-brand-blue: #0066ff;
+  --service-brand-sky: #38bdf8;
+}
+
+.service-detail-page .service-detail-hero {
+  background:
+    radial-gradient(ellipse at 75% 15%, rgba(0, 102, 255, .24), transparent 36%),
+    radial-gradient(ellipse at 96% 75%, rgba(56, 189, 248, .12), transparent 34%),
+    linear-gradient(125deg, #03091e, #051336 58%, #0b3156) !important;
+  color: #f8fbff !important;
+}
+
+.service-detail-page .service-detail-hero::before {
+  background-image:
+    linear-gradient(rgba(125, 211, 252, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 211, 252, .045) 1px, transparent 1px) !important;
+}
+
+.service-detail-page .service-detail-eyebrow {
+  color: #7dd3fc !important;
+}
+
+.service-detail-page .service-detail-back,
+.service-detail-page .service-detail-lede,
+.service-detail-page .service-detail-hero h1 {
+  color: #f8fbff !important;
+}
+
+.service-detail-page .service-detail-back:hover {
+  color: #7dd3fc !important;
+}
+
+.service-detail-page .service-detail-hero-actions button,
+.service-detail-page .service-detail-cta-panel > button,
+.service-detail-page .service-detail-integration-cta {
+  background: #0066ff !important;
+  color: #fff !important;
+}
+
+.service-detail-page .service-detail-hero-actions button:hover,
+.service-detail-page .service-detail-cta-panel > button:hover,
+.service-detail-page .service-detail-integration-cta:hover {
+  background: #0052cc !important;
+}
+
+.service-detail-page .service-detail-hero-actions a {
+  border-color: rgba(125, 211, 252, .45) !important;
+  color: #eaf5ff !important;
+}
+
+.service-detail-page .service-detail-hero-actions a:hover {
+  border-color: rgba(125, 211, 252, .8) !important;
+  background: rgba(255, 255, 255, .08) !important;
+}
+
+.service-detail-page .service-detail-proof {
+  background: #051336 !important;
+}
+
+.service-detail-page .service-detail-proof-item > span,
+.service-detail-page .service-detail-process-index,
+.service-detail-page .service-detail-card-dot,
+.service-detail-page .service-detail-offering-icon,
+.service-detail-page .service-detail-tech-icon {
+  color: #38bdf8 !important;
+}
+
+.service-detail-page .service-detail-intro,
+.service-detail-page .service-detail-fit-wrap,
+.service-detail-page .service-detail-challenges-wrap,
+.service-detail-page .service-detail-offerings,
+.service-detail-page .service-detail-tech-wrap,
+.service-detail-page .service-detail-tech-integration-wrap,
+.service-detail-page .service-detail-faq,
+.service-detail-page .service-detail-cta {
+  background: #fff !important;
+}
+
+.service-detail-page .service-detail-fit-card,
+.service-detail-page .service-detail-challenge-card,
+.service-detail-page .service-detail-engagement-card,
+.service-detail-page .service-detail-tech-group,
+.service-detail-page .service-detail-tech-column,
+.service-detail-page .service-detail-integration-column,
+.service-detail-page .service-detail-integration-area,
+.service-detail-page .service-detail-offering-card {
+  border-color: #dbe5f3 !important;
+  border-radius: 14px !important;
+  background: #f7faff !important;
+}
+
+.service-detail-page .service-detail-fit-card h3,
+.service-detail-page .service-detail-challenge-card h3,
+.service-detail-page .service-detail-engagement-card h3,
+.service-detail-page .service-detail-offering-card h3,
+.service-detail-page .service-detail-integration-area h3 {
+  color: #051336 !important;
+}
+
+.service-detail-page .service-detail-fit-card p,
+.service-detail-page .service-detail-challenge-card p,
+.service-detail-page .service-detail-engagement-card p,
+.service-detail-page .service-detail-offering-card p,
+.service-detail-page .service-detail-integration-area p {
+  color: #52627a !important;
+}
+
+.service-detail-page .service-detail-process {
+  background:
+    radial-gradient(ellipse at 86% 0%, rgba(0, 102, 255, .2), transparent 45%),
+    #07162a !important;
+}
+
+.service-detail-page .service-detail-process .service-detail-section-heading h2,
+.service-detail-page .service-detail-process .service-detail-section-heading > p:not(.service-detail-kicker),
+.service-detail-page .service-detail-process-card h3,
+.service-detail-page .service-detail-process-card p {
+  color: #eaf3ff !important;
+}
+
+.service-detail-page .service-detail-process-rule {
+  background: rgba(56, 189, 248, .35) !important;
+}
+
+.service-detail-page .service-detail-process-rule::before {
+  border-color: #07162a !important;
+  background: #38bdf8 !important;
+}
+
+.service-detail-page .service-detail-process-index {
+  color: #7dd3fc !important;
+}
+
+.service-detail-page .service-detail-tech-tool {
+  border-color: #dbe5f3 !important;
+  background: #fff !important;
+  color: #263b5a !important;
+}
+
+.service-detail-page .service-detail-integration-area > span,
+.service-detail-page .service-detail-tech-icon,
+.service-detail-page .service-detail-offering-icon {
+  background: #e8f2ff !important;
+  color: #0066ff !important;
+}
+
+.service-detail-page .service-detail-kicker {
+  color: #0066ff !important;
+}
+
+.service-detail-page .service-detail-panel,
+.service-detail-page .service-detail-tech-panel,
+.service-detail-page .service-detail-tech-integration-panel {
+  border-color: #dbe5f3 !important;
+  background: #f7faff !important;
+}
+
+.service-detail-page .service-detail-section-heading h2,
+.service-detail-page .service-detail-intro h2,
+.service-detail-page .service-detail-faq h2 {
+  color: #051336 !important;
+}
+
+.service-detail-page .service-detail-section-heading > p:not(.service-detail-kicker),
+.service-detail-page .service-detail-intro-grid > p,
+.service-detail-page .service-detail-faq-grid > div > p:not(.service-detail-kicker) {
+  color: #52627a !important;
+}
+
+.service-detail-page .service-detail-cta-panel {
+  border-color: rgba(125, 211, 252, .2) !important;
+  background:
+    radial-gradient(ellipse at 80% 10%, rgba(0, 102, 255, .2), transparent 45%),
+    #051336 !important;
+}
+
+.service-detail-page .service-detail-cta-panel h2,
+.service-detail-page .service-detail-cta-panel p:not(.service-detail-kicker) {
+  color: #f8fbff !important;
+}
+
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-intro,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-fit-wrap,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-challenges-wrap,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-offerings,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-tech-wrap,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-tech-integration-wrap,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-faq,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-cta {
+  background: #080f1c !important;
+}
+
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-fit-card,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-challenge-card,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-engagement-card,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-tech-group,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-tech-column,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-integration-column,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-integration-area,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-offering-card,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-panel,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-tech-panel,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-tech-integration-panel {
+  border-color: #253348 !important;
+  background: #101a2a !important;
+}
+
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-fit-card h3,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-challenge-card h3,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-engagement-card h3,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-offering-card h3,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-integration-area h3,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-section-heading h2,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-intro h2,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-faq h2 {
+  color: #edf4ff !important;
+}
+
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-fit-card p,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-challenge-card p,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-engagement-card p,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-offering-card p,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-integration-area p,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-section-heading > p:not(.service-detail-kicker),
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-intro-grid > p,
+.app-shell[data-theme="dark"] .service-detail-page .service-detail-faq-grid > div > p:not(.service-detail-kicker) {
+  color: #aebdca !important;
+}
+
+.portfolio-project-logo {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: clamp(120px, 36%, 170px);
+  height: clamp(78px, 25%, 112px);
+  place-items: center;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, .72);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 20px 46px rgba(0, 0, 0, .28);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 320ms cubic-bezier(.16, 1, .3, 1);
+}
+
+.portfolio-project-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.portfolio-card-content:hover .portfolio-project-logo,
+.perspective-carousel-card:hover .portfolio-project-logo {
+  transform: translate(-50%, -50%) scale(1.04);
+}
+
+.perspective-carousel-card .portfolio-project-logo {
+  width: clamp(130px, 42%, 180px);
+  height: clamp(82px, 26%, 116px);
+}
+
+.portfolio-project-modal-preview {
+  position: relative;
+}
+
+.portfolio-project-modal-preview .portfolio-project-logo {
+  width: clamp(135px, 38%, 190px);
+  height: clamp(86px, 28%, 120px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-card-content:hover .portfolio-project-logo,
+  .perspective-carousel-card:hover .portfolio-project-logo {
+    transform: translate(-50%, -50%);
   }
 }
 
@@ -1521,6 +1814,7 @@
 }
 
 .services-project-logo {
+  position: relative;
   display: grid;
   min-height: 148px;
   place-items: center;
@@ -1545,6 +1839,24 @@
   padding: 7px;
   border-radius: 12px;
   background: rgba(255,255,255,.96);
+}
+
+.services-project-logo .services-project-preview {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: inherit;
+  background: transparent;
+  filter: brightness(.68);
+  object-fit: cover;
+}
+
+.services-project-logo .services-project-logo-mark {
+  position: relative;
+  z-index: 1;
 }
 
 .services-project-card > div:last-child > span {
@@ -2277,6 +2589,16 @@
   isolation: isolate;
   color: #fff;
   background-color: #07162a;
+}
+
+.client-project-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  filter: brightness(.66) saturate(.9);
+  object-fit: cover;
 }
 
 .client-project-art::before,
@@ -3179,6 +3501,7 @@
 
 .about-client-work-index {
   position: absolute;
+  z-index: 1;
   top: 14px;
   left: 16px;
   color: rgba(255,255,255,.7);
@@ -9289,6 +9612,62 @@
 
   .about-tools-list {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .home-client-project-grid,
+  .services-project-grid,
+  .portfolio-work-grid,
+  .about-client-work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-shell .md\:grid-cols-3,
+  .app-shell .md\:grid-cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .portfolio-work-grid {
+    gap: 16px;
+  }
+
+  .portfolio-work-grid > article,
+  .home-client-project-grid > article,
+  .services-project-grid > article,
+  .about-client-work-grid > article {
+    min-width: 0;
+  }
+
+  .portfolio-card-actions {
+    gap: 8px;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+}
+
+.perspective-carousel-stage > .perspective-carousel-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform:
+    translate(-50%, -50%)
+    translateX(var(--carousel-offset, 0%))
+    scale(var(--carousel-scale, 1))
+    rotateY(var(--carousel-rotation, 0deg));
+}
+
+@media (max-width: 767px) {
+  .perspective-carousel-stage > .perspective-carousel-card:not([data-active="true"]) {
+    visibility: hidden;
+    opacity: 0 !important;
+    pointer-events: none;
+  }
+
+  .perspective-carousel-stage > .perspective-carousel-card[data-active="true"] {
+    transform: translate(-50%, -50%);
   }
 }
 

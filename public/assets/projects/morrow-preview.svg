@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f4ede7"/>
+  <rect width="1280" height="720" rx="28" fill="#fbf8f4"/>
+  <rect y="0" width="1280" height="62" fill="#fff"/>
+  <text x="72" y="39" fill="#252222" font-family="Georgia,serif" font-size="25" font-weight="700" letter-spacing="1">morrow</text>
+  <g fill="#534d49" font-family="Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1"><text x="454" y="36">NEW ARRIVALS</text><text x="584" y="36">WOMEN</text><text x="678" y="36">MEN</text><text x="748" y="36">OUR STORY</text></g>
+  <circle cx="1176" cy="30" r="16" fill="#f5f0ec"/><path d="M1170 26h12l-1 14h-10zM1173 25a3 3 0 0 1 6 0" fill="none" stroke="#403a36" stroke-width="1.5"/>
+  <rect x="56" y="88" width="1168" height="576" rx="4" fill="#e9ddd3"/>
+  <rect x="56" y="88" width="553" height="576" fill="#d8c6b8"/>
+  <rect x="609" y="88" width="615" height="576" fill="#f1e8df"/>
+  <text x="107" y="162" fill="#51443c" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">THE EVERYDAY EDIT</text>
+  <text x="106" y="228" fill="#332b27" font-family="Georgia,serif" font-size="51">Good clothes,</text>
+  <text x="106" y="287" fill="#332b27" font-family="Georgia,serif" font-size="51">good days.</text>
+  <text x="108" y="331" fill="#71645b" font-family="Arial,sans-serif" font-size="16">Thoughtful pieces for whatever the day brings.</text>
+  <rect x="108" y="367" width="168" height="48" rx="24" fill="#d85e4e"/>
+  <text x="139" y="397" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">SHOP THE EDIT</text>
+  <g>
+    <path d="M816 180c-22 8-38 28-42 56l-28 139 54 12 25-97-10 145h174l-12-145 26 97 54-12-31-139c-5-26-21-46-43-56l-39-15h-86z" fill="#bd7868"/>
+    <path d="M850 171c6 19 18 29 38 29s33-10 39-29l-18-15h-41z" fill="#e0bba9"/>
+    <path d="M847 201l-42 46 37 31 30-45M929 201l42 46-37 31-30-45" fill="#c98676"/>
+    <path d="M846 434h171l8 40H837z" fill="#725a4d"/>
+    <path d="M850 478h162l-5 80H855z" fill="#9d7663"/>
+    <circle cx="889" cy="129" r="38" fill="#d8aa91"/>
+    <path d="M851 133c-4-44 19-62 45-62 31 0 47 25 42 57-10-17-24-25-48-25-10 18-21 26-39 30" fill="#302b28"/>
+  </g>
+  <g fill="#3f3732" font-family="Arial,sans-serif"><text x="1092" y="554" font-size="12" font-weight="700" letter-spacing="2">NEW SEASON</text><text x="1092" y="584" font-family="Georgia,serif" font-size="22">Soft structure</text><text x="1092" y="610" fill="#7a6d65" font-size="13">Made for everyday movement.</text></g>
+  <path d="M1088 634h106" stroke="#4b403a" stroke-width="1.5"/>
+</svg>

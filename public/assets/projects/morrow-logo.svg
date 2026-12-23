@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <circle cx="67" cy="60" r="36" fill="#0B1C3A"/>
+  <path d="M47 77V43h8l12 16 12-16h8v34h-9V57L67 71 56 57v20h-9Z" fill="#fff"/>
+  <circle cx="95" cy="33" r="5" fill="#38BDF8"/>
+  <text x="119" y="68" fill="#0B1C3A" font-family="Georgia,serif" font-size="34" font-weight="700" letter-spacing="1">morrow</text>
+  <text x="122" y="89" fill="#62748B" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2.5">EVERYDAY, ELEVATED</text>
+</svg>

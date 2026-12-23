@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <rect x="32" y="25" width="70" height="70" rx="19" fill="#EAF2FF"/>
+  <path d="M48 43h14v14H48V43Zm26 0h14v14H74V43ZM48 69h14v14H48V69Zm27 0h13v13H75V69Z" fill="#1769E0"/>
+  <path d="m67 66 8 8 17-21" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="119" y="60" fill="#0B1C3A" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-1">MaintainIQ</text>
+  <text x="121" y="83" fill="#62748B" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">ASSET CARE, IN CONTROL</text>
+</svg>

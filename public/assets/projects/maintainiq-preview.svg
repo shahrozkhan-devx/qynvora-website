@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f2f7f6"/>
+  <rect width="1280" height="720" rx="28" fill="#f7faf9"/>
+  <rect width="225" height="720" fill="#112d33"/>
+  <rect x="25" y="24" width="38" height="38" rx="12" fill="#1bb9a5"/>
+  <path d="M35 44h18M44 35v18" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="77" y="50" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">MaintainIQ</text>
+  <text x="28" y="112" fill="#7fa3a3" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">FACILITIES</text>
+  <rect x="16" y="130" width="193" height="44" rx="10" fill="#1c474a"/>
+  <circle cx="40" cy="152" r="7" fill="#46d8c0"/>
+  <text x="60" y="157" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="600">Dashboard</text>
+  <g fill="#a0b7b6" font-family="Arial,sans-serif" font-size="14"><text x="60" y="211">Assets</text><text x="60" y="258">Work orders</text><text x="60" y="305">QR codes</text><text x="60" y="352">History</text><text x="60" y="399">Settings</text></g>
+  <g fill="none" stroke="#9bb6b4" stroke-width="2"><rect x="33" y="194" width="14" height="14" rx="3"/><path d="M34 247h13v13H34zM37 243v4M44 243v4"/><path d="M34 294h14v14H34zM38 298h6M38 302h6"/><path d="M35 342v-7h12v7M35 342h12v7H35z"/></g>
+  <rect x="256" y="25" width="986" height="72" rx="16" fill="#fff"/>
+  <text x="286" y="54" fill="#75868a" font-family="Arial,sans-serif" font-size="12">MAINTENANCE OPERATIONS</text>
+  <text x="286" y="79" fill="#18353a" font-family="Arial,sans-serif" font-size="20" font-weight="700">Dashboard</text>
+  <rect x="1129" y="44" width="88" height="34" rx="10" fill="#1ab49e"/>
+  <text x="1147" y="66" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">+ New ticket</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="256" y="118" width="225" height="115" rx="15" fill="#fff"/><rect x="497" y="118" width="225" height="115" rx="15" fill="#fff"/>
+    <rect x="738" y="118" width="225" height="115" rx="15" fill="#fff"/><rect x="979" y="118" width="263" height="115" rx="15" fill="#fff"/>
+    <g fill="#75868a" font-size="13"><text x="279" y="150">TOTAL ASSETS</text><text x="520" y="150">OPEN REQUESTS</text><text x="761" y="150">IN PROGRESS</text><text x="1002" y="150">COMPLETED THIS MONTH</text></g>
+    <g fill="#18353a" font-size="30" font-weight="700"><text x="279" y="194">128</text><text x="520" y="194">12</text><text x="761" y="194">07</text><text x="1002" y="194">34</text></g>
+    <g fill="#18a18d" font-size="12"><text x="279" y="216">Across 4 locations</text><text x="520" y="216">3 urgent</text><text x="761" y="216">Assigned to technicians</text><text x="1002" y="216">+8 from last month</text></g>
+    <rect x="256" y="256" width="610" height="253" rx="15" fill="#fff"/>
+    <text x="282" y="291" fill="#18353a" font-size="17" font-weight="700">Request activity</text>
+    <text x="282" y="312" fill="#89979a" font-size="12">Maintenance requests by week</text>
+    <path d="M291 461H835M291 415H835M291 369H835M291 333H835" stroke="#eaf0ef"/>
+    <path d="M308 434 385 399 464 420 542 365 620 387 698 342 776 360 828 323" fill="none" stroke="#1cb7a1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#1cb7a1"><circle cx="308" cy="434" r="5"/><circle cx="464" cy="420" r="5"/><circle cx="620" cy="387" r="5"/><circle cx="776" cy="360" r="5"/></g>
+    <rect x="886" y="256" width="356" height="253" rx="15" fill="#fff"/>
+    <text x="912" y="291" fill="#18353a" font-size="17" font-weight="700">Upcoming maintenance</text>
+    <g fill="#728386" font-size="12"><text x="912" y="337">Air compressor · AC-014</text><text x="912" y="389">Safety inspection · EQ-021</text><text x="912" y="441">Generator service · GN-004</text></g>
+    <g fill="#1d806f" font-size="11" font-weight="700"><rect x="1151" y="320" width="64" height="24" rx="12" fill="#e4f6f2"/><text x="1162" y="336">TODAY</text><rect x="1151" y="372" width="64" height="24" rx="12" fill="#eaf3f8"/><text x="1158" y="388">2 DAYS</text><rect x="1151" y="424" width="64" height="24" rx="12" fill="#eaf3f8"/><text x="1158" y="440">5 DAYS</text></g>
+    <rect x="256" y="531" width="986" height="155" rx="15" fill="#fff"/>
+    <text x="282" y="566" fill="#18353a" font-size="17" font-weight="700">Latest work orders</text>
+    <g fill="#839194" font-size="11" font-weight="700"><text x="282" y="600">REQUEST</text><text x="620" y="600">ASSET</text><text x="836" y="600">PRIORITY</text><text x="1055" y="600">STATUS</text></g>
+    <g fill="#526467" font-size="12"><text x="282" y="630">Hydraulic pressure check</text><text x="620" y="630">Pump · P-108</text><text x="836" y="630">High</text><text x="1055" y="630">In progress</text><text x="282" y="662">Replace inspection light</text><text x="620" y="662">Crane · CR-012</text><text x="836" y="662">Normal</text><text x="1055" y="662">Reported</text></g>
+  </g>
+</svg>

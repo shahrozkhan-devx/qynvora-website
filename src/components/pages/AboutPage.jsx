@@ -248,22 +248,13 @@ const AboutPage = ({ onStartConsultation }) => {
             "0",
             index + 1
           ] }),
+          project.imageUrl && /* @__PURE__ */ jsx("img", { src: project.imageUrl, alt: "", "aria-hidden": "true", loading: "lazy", className: "about-client-preview-image" }),
           /* @__PURE__ */ jsx("span", { className: "about-client-logo-frame", children: /* @__PURE__ */ jsx("img", { src: project.logoUrl, alt: `${project.title} logo`, loading: "lazy" }) })
         ] }),
         /* @__PURE__ */ jsxs("div", { className: "about-client-work-body", children: [
           /* @__PURE__ */ jsx("span", { className: "about-client-industry", children: project.industry }),
           /* @__PURE__ */ jsx("h3", { children: project.title }),
           /* @__PURE__ */ jsx("p", { children: project.problem }),
-          /* @__PURE__ */ jsxs("div", { className: "about-client-work-actions", children: [
-            /* @__PURE__ */ jsxs("a", { href: project.repoUrl, target: "_blank", rel: "noreferrer", children: [
-              "View repository ",
-              /* @__PURE__ */ jsx(ArrowUpRight, { "aria-hidden": "true", size: 14 })
-            ] }),
-            project.websiteUrl && /* @__PURE__ */ jsxs("a", { href: project.websiteUrl, target: "_blank", rel: "noreferrer", children: [
-              "Live site ",
-              /* @__PURE__ */ jsx(ArrowUpRight, { "aria-hidden": "true", size: 14 })
-            ] })
-          ] })
         ] })
       ] }, project.id)) })
     ] }) }),

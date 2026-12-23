@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <path d="M37 43h55l-5 60H42l-5-60Z" fill="#EAF2FF"/>
+  <path d="M51 47v-9a14 14 0 0 1 28 0v9" stroke="#1769E0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 67h25" stroke="#1769E0" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="89" cy="33" r="7" fill="#38BDF8"/>
+  <text x="112" y="64" fill="#0B1C3A" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="-1">RETAIL</text>
+  <text x="114" y="88" fill="#62748B" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">STOREFRONT</text>
+</svg>

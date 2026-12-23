@@ -213,13 +213,14 @@ const HomePage = ({
               }
             )
           ] }),
-          /* @__PURE__ */ jsx("div", { className: "grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6", children: CLIENT_PROJECTS.map((project, idx) => /* @__PURE__ */ jsxs(
+          /* @__PURE__ */ jsx("div", { className: "home-client-project-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6", children: CLIENT_PROJECTS.map((project, idx) => /* @__PURE__ */ jsxs(
             "article",
             {
               className: "sm-card client-project-card overflow-hidden",
               style: { animationDelay: `${idx * 90}ms` },
               children: [
                 /* @__PURE__ */ jsxs("div", { className: `client-project-art client-project-art-${idx + 1}`, children: [
+                  project.imageUrl && /* @__PURE__ */ jsx("img", { src: project.imageUrl, alt: "", "aria-hidden": "true", loading: "lazy", className: "client-project-photo" }),
                   /* @__PURE__ */ jsxs("span", { className: "client-project-number", children: [
                     "0",
                     idx + 1
@@ -242,34 +243,6 @@ const HomePage = ({
                   ] }),
                   /* @__PURE__ */ jsx("h3", { className: "font-display text-xl font-bold text-[#051336] mb-2", children: project.title }),
                   /* @__PURE__ */ jsx("p", { className: "text-sm text-slate-600 leading-relaxed min-h-[3rem]", children: project.deliverable }),
-                  /* @__PURE__ */ jsxs("div", { className: "mt-5 flex flex-wrap gap-3", children: [
-                    /* @__PURE__ */ jsxs(
-                      "a",
-                      {
-                        href: project.repoUrl,
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        className: "inline-flex items-center gap-1.5 text-xs font-semibold text-[#051336] hover:text-[#0066FF]",
-                        children: [
-                          /* @__PURE__ */ jsx("span", { children: "View repository" }),
-                          /* @__PURE__ */ jsx(ArrowUpRight, { className: "w-3.5 h-3.5 qyn-arrow-diag" })
-                        ]
-                      }
-                    ),
-                    project.websiteUrl && /* @__PURE__ */ jsxs(
-                      "a",
-                      {
-                        href: project.websiteUrl,
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        className: "inline-flex items-center gap-1.5 text-xs font-semibold text-[#051336] hover:text-[#0066FF]",
-                        children: [
-                          /* @__PURE__ */ jsx("span", { children: "Visit website" }),
-                          /* @__PURE__ */ jsx(ArrowUpRight, { className: "w-3.5 h-3.5 qyn-arrow-diag" })
-                        ]
-                      }
-                    )
-                  ] })
                 ] })
               ]
             },
